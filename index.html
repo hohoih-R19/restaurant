@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOIR — Fine Dining</title>
+<meta name="description" content="NOIR is a fine dining restaurant offering seasonal tasting menus, private dining and unforgettable evenings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="pre" aria-hidden="true"><div class="pre-in">NOIR<small>Fine Dining</small><i></i></div></div>
+
+<header class="nav" id="nav">
+  <a href="#home" class="logo" aria-label="NOIR home">NOIR<small>Fine Dining</small></a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="links"><span></span><span></span></button>
+  <nav class="links" id="links" aria-label="Main">
+    <a href="#home">Home</a><a href="#story">Our Story</a><a href="#menu">Menu</a>
+    <a href="#experience">Experience</a><a href="#gallery">Gallery</a><a href="#reservations">Reservations</a><a href="#contact">Contact</a>
+    <a href="#reservations" class="btn btn-gold nav-cta">Reserve</a>
+  </nav>
+</header>
+
+<main id="main">
+<section class="hero" id="home">
+  <img class="hero-bg" id="heroBg" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=2000&q=80" alt="Plated fine dining dish in a candle-lit dining room">
+  <div class="hero-in">
+    <p class="loc">Mumbai · Est. 2012</p>
+    <h1><span>An Artful</span> <span>Expression</span> <span>of Taste.</span></h1>
+    <p class="lead">Where extraordinary ingredients meet timeless elegance and unforgettable dining.</p>
+    <div class="btns"><a href="#menu" class="btn btn-gold">Discover Our Menu</a><a href="#reservations" class="btn btn-line">Reserve a Table</a></div>
+  </div>
+  <a href="#story" class="scroll" aria-label="Scroll down"><i></i>Scroll</a>
+</section>
+
+<section class="story" id="story">
+  <div class="story-img reveal"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=80" alt="Warmly lit NOIR dining room" loading="lazy"><span class="deco">Since 2012</span></div>
+  <div class="story-txt reveal">
+    <h2>Dinner, composed slowly.</h2>
+    <p>NOIR began as twelve seats and a single tasting menu. Today it remains a room built for attention: low light, quiet service and a kitchen that cooks only what the season offers.</p>
+    <blockquote>“I cook less, but I cook it better. Every plate should taste of where it came from.”<cite>— Chef Elena Marchetti</cite></blockquote>
+    <a href="#experience" class="btn btn-gold">Discover Our Story</a>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="head reveal"><h2>The Signature Menu</h2><p>Seasonal dishes, priced per plate. Our team can adapt any dish for allergies.</p></div>
+  <div class="tabs" role="tablist" id="tabs" aria-label="Menu categories"></div>
+  <div class="grid" id="menuGrid" aria-live="polite"></div>
+  <p class="legend">V Vegetarian · VG Vegan · GF Gluten-free</p>
+</section>
+
+<section class="sig" id="signature">
+  <div class="sig-img reveal"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1100&q=80" alt="Wagyu beef tenderloin with jus" loading="lazy"><span class="badge">Chef’s<br>Signature</span></div>
+  <div class="sig-card reveal">
+    <h2>Wagyu Beef Tenderloin</h2>
+    <p>Grade A5 wagyu seared over charcoal, rested, and finished with a bone-marrow jus reduced for two days.</p>
+    <p class="ing"><b>Ingredients:</b> wagyu tenderloin, bone marrow, black garlic, smoked potato purée, charred shallot, thyme.</p>
+    <p class="price">₹4,800</p>
+    <a href="#reservations" class="btn btn-gold">Reserve to taste it</a>
+  </div>
+</section>
+
+<section class="exp" id="experience">
+  <div class="head reveal"><h2>Ways to dine with us</h2></div>
+  <div class="cards">
+    <article class="card reveal"><img src="https://images.unsplash.com/photo-1559329007-40df8a9345d8?auto=format&fit=crop&w=800&q=80" alt="Private dining room set for a dinner" loading="lazy"><div><h3>Private Dining</h3><p>A closed room for up to 14 guests with a dedicated sommelier and bespoke menu.</p></div></article>
+    <article class="card reveal"><img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=800&q=80" alt="Candle-lit table for two" loading="lazy"><div><h3>Romantic Dining</h3><p>Corner tables, candlelight and a paced evening for two.</p></div></article>
+    <article class="card reveal"><img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=800&q=80" alt="Course from the seasonal tasting menu" loading="lazy"><div><h3>Seasonal Tasting Menu</h3><p>Seven courses that change with the market, with optional wine pairing.</p></div></article>
+    <article class="card reveal"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=80" alt="Celebration dish at the table" loading="lazy"><div><h3>Special Occasions</h3><p>Anniversaries and milestones, marked with a handwritten menu and a final course on us.</p></div></article>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="head reveal"><h2>Inside NOIR</h2></div>
+  <div class="mosaic" id="mosaic"></div>
+</section>
+
+<section class="testi" id="testimonials">
+  <div class="slider" id="slider" aria-roledescription="carousel" aria-label="Guest reviews"></div>
+  <div class="dots" id="dots"></div>
+</section>
+
+<section class="resv" id="reservations">
+  <div class="resv-txt reveal">
+    <h2>Reserve a table</h2>
+    <p>Tell us when you’d like to join us. We confirm every request by email within 24 hours.</p>
+    <p class="note"><strong>Demo note:</strong> this form is front-end only. Nothing is sent or stored until you connect a backend or a booking service.</p>
+  </div>
+  <form id="resvForm" class="form reveal" novalidate>
+    <div class="f"><label for="name">Full name</label><input id="name" name="name" type="text" autocomplete="name" required><small class="err"></small></div>
+    <div class="f"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required><small class="err"></small></div>
+    <div class="f"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" required><small class="err"></small></div>
+    <div class="row">
+      <div class="f"><label for="date">Date</label><input id="date" name="date" type="date" required><small class="err"></small></div>
+      <div class="f"><label for="time">Time</label><select id="time" name="time" required><option value="">Select</option><option>18:00</option><option>18:30</option><option>19:00</option><option>19:30</option><option>20:00</option><option>20:30</option><option>21:00</option></select><small class="err"></small></div>
+      <div class="f"><label for="guests">Guests</label><select id="guests" name="guests" required><option value="">Select</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select><small class="err"></small></div>
+    </div>
+    <div class="f"><label for="req">Special requests</label><textarea id="req" name="req" rows="3"></textarea></div>
+    <button class="btn btn-gold" type="submit">Request reservation</button>
+    <p class="ok" id="resvOk" role="status" hidden></p>
+  </form>
+</section>
+
+<section class="contact" id="contact">
+  <div class="head reveal"><h2>Find us</h2><p class="note">Sample details. Edit them in index.html.</p></div>
+  <div class="c-grid">
+    <div class="reveal">
+      <address>
+        <p><b>Address</b><br>14 Marine Lines, Mumbai 400020</p>
+        <p><b>Phone</b><br><a href="tel:+912212345678">+91 22 1234 5678</a></p>
+        <p><b>Email</b><br><a href="mailto:hello@noir-dining.example">hello@noir-dining.example</a></p>
+      </address>
+      <p><b>Hours</b><br>Tue–Thu 18:00–23:00<br>Fri–Sun 18:00–00:00<br>Closed Monday</p>
+      <p class="social"><a href="#" aria-label="Instagram">Instagram</a><a href="#" aria-label="Facebook">Facebook</a><a href="#" aria-label="X">X</a></p>
+    </div>
+    <div class="map reveal"><iframe title="Map of NOIR location" loading="lazy" src="https://www.google.com/maps?q=Marine+Lines+Mumbai&output=embed"></iframe></div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="f-grid">
+    <div><a href="#home" class="logo">NOIR<small>Fine Dining</small></a><p>Seasonal cooking, quiet service, long evenings.</p></div>
+    <nav aria-label="Footer"><a href="#story">Our Story</a><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#reservations">Reservations</a></nav>
+    <div><p>14 Marine Lines, Mumbai<br>+91 22 1234 5678<br>hello@noir-dining.example</p><p class="social"><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">X</a></p></div>
+    <form id="news" novalidate><label for="nemail">Newsletter</label><div class="nrow"><input id="nemail" type="email" placeholder="Your email" required><button class="btn btn-gold" type="submit">Join</button></div><small id="nmsg" role="status"></small></form>
+  </div>
+  <p class="copy">© <span id="yr"></span> NOIR — Fine Dining. All rights reserved.</p>
+</footer>
+
+<button class="top" id="top" aria-label="Back to top">↑</button>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Image viewer">
+  <button class="lb-x" id="lbX" aria-label="Close">×</button>
+  <button class="lb-n prev" id="lbP" aria-label="Previous image">‹</button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb-n next" id="lbN" aria-label="Next image">›</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
